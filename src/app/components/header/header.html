@@ -1,0 +1,50 @@
+<header class="header-container">
+  
+  <div class="top-bar">
+    <div class="logo">
+      <img src="https://www.pakex.com.bo/wp-content/uploads/2016/12/logopakex.jpg" alt="PAKEx Logo">
+    </div>
+    
+    <div class="contact-info">
+      <div class="info-item">
+        <i class="fa-solid fa-headphones"></i>
+        <div>
+          <span class="label">Llámenos</span>
+          <strong>+591 3396361</strong>
+        </div>
+      </div>
+      
+      <div class="info-item">
+        <i class="fa-regular fa-clock"></i>
+        <div>
+          <span class="label">Horario Atención</span>
+          <strong>08:00 - 18:00</strong>
+        </div>
+      </div>
+      
+      <div class="info-item">
+        <i class="fa-regular fa-envelope"></i>
+        <div>
+          <span class="label">Email</span>
+          <strong>info@pakex.com.bo</strong>
+        </div>
+      </div>
+      
+<button class="btn-accesos" (click)="abrirAccesos()">ACCESOS</button>    </div>
+  </div>
+
+  <nav class="navbar">
+  <ul class="nav-links">
+      @for (item of menu; track item.nombre) {
+        <li>
+          <a [routerLink]="item.ruta" style="cursor: pointer;">{{ item.nombre }}</a>
+        </li>
+      }
+    </ul>
+    
+    <div class="social-icon">
+      <i class="fa-brands fa-facebook-f"></i>
+    </div>
+  </nav>
+  
+</header>

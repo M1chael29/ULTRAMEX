@@ -1,0 +1,67 @@
+<section class="seccion-servicios contenedor">
+  <h2 class="titulo-seccion">NUESTROS SERVICIOS</h2>
+  <div class="grid-servicios">
+    @for (servicio of listaServicios; track servicio.titulo) {
+      <app-service-card 
+        [titulo]="servicio.titulo" 
+        [descripcion]="servicio.descripcion" 
+        [icono]="servicio.icono">
+      </app-service-card>
+    }
+  </div>
+</section>
+
+<div class="cta-section">
+  <div class="contenedor cta-flex">
+    <p class="cta-text">¿Necesitas ayuda? Quieres que alguien de nuestro personal te pueda ayudar.</p>
+    <button class="btn-primary" routerLink="/contacto">CONTACTAR AL SERVICIO DEL CLIENTE</button>
+  </div>
+</div>
+
+<div class="welcome-section">
+  <div class="welcome-overlay">
+    <div class="contenedor welcome-content">
+      <h2>BIENVENIDOS</h2>
+      <h4 class="cyan-text">PAKEX - SERVICIO DE EXPRESO COURIER</h4>
+      <hr class="short-divider">
+      <p class="quote-text">"Somos una empresa orientada al cliente, cuyos valores son el trabajo en equipo, la responsabilidad y la fidelidad, brindamos servicios con calidad y precios competitivos. El éxito de los negocios de nuestros clientes es nuestro éxito, pues somos sus aliados estratégicos para el transporte seguro y rapido de sus envios urgentes".</p>
+      <p class="author">
+        <strong>LIC. SANDRO ROJAS</strong><br>
+        <strong>GERENTE ADMINISTRATIVO FINANCIERO</strong><br>
+        <strong>PAKEX SRL</strong>
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="about-contact-section contenedor">
+  <div class="ac-grid">
+    
+    <div class="about-preview">
+      <h2>SOBRE NOSOTROS</h2>
+      <p>Contamos con mas de 10 años de experiencia en el mercado nacional respaldada por nuestra cartera de clientes, además de contar con personal altamente calificado, oficinas propias en el área troncal y un seguimiento personalizado en tiempos óptimos y reales, por otra parte hemos creado <strong>TARIFAS ESPECIALES Y CORPORATIVAS</strong> con la determinación de lograr su entera satisfacción.</p>
+      <p>PAKEx se considera responsable por sus correspondencias, paquetes, Cajas hasta el momento de recibo conforme por parte del Usuario, quedando exento de responsabilidad por hechos acontecidos luego de la recepción conforme por parte del Usuario, o incluso previos a dicha recepción, si ya el Usuario ha aceptado dichas mercancías de manera conforme sin presentar ninguna queja u oposición contra la misma.</p>
+      <a routerLink="/nosotros" class="read-more">LEER MAS</a>
+    </div>
+
+    <div class="quick-contact-card">
+      <h3>CONSULTA RAPIDA</h3>
+      <p>Si tienes alguna consulta o deseas realizar una cotización, no dudes en ponerte en contacto con nosotros, rellenando el siguiente formulario.</p>
+      
+      <form class="quick-form">
+        <input type="text" class="input-nombre" placeholder="Nombre Completo">
+        <input type="text" class="input-sujeto" placeholder="Sujeto">
+        <input type="email" class="input-email" placeholder="E-mail">
+        <select class="input-select">
+          <option>Mensajeria y Courrier</option>
+          <option>Transporte de Carga</option>
+          <option>Nivel Nacional</option>
+        </select>
+        <textarea class="input-mensaje" placeholder="Mensaje"></textarea>
+        
+        <button type="button" class="btn-primary btn-enviar" (click)="enviarConsulta()">ENVIAR MENSAJE</button>
+      </form>
+    </div>
+
+  </div>
+</div>

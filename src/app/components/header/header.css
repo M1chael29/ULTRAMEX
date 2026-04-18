@@ -1,0 +1,129 @@
+.header-container {
+  width: 100%;
+  font-family: var(--fuente-textos), sans-serif;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* --- Franja Blanca (Top) --- */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background-color: white;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo img {
+  max-width: 280px;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--texto-titulos);
+}
+
+.info-item i {
+  font-size: 1.5rem;
+  color: var(--color-primario-azul);
+}
+
+.info-item div {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item .label {
+  font-size: 0.85rem;
+  color: var(--texto-parrafos);
+}
+
+.btn-accesos {
+  background-color: var(--color-primario-azul);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-accesos:hover {
+  background-color: var(--color-hover-azul);
+}
+
+/* --- Franja Azul (Navegación) --- */
+.navbar {
+  background-color: var(--color-primario-azul);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  padding: 18px 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--color-secundario-verde); /* Da un toque verde sutil al pasar el mouse */
+}
+
+.social-icon {
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 18px 22px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.social-icon:hover {
+  background-color: var(--color-hover-azul);
+}
+
+/* --- Responsivo Básico (Para móviles) --- */
+@media (max-width: 1024px) {
+  .top-bar {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+  .contact-info {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .navbar {
+    flex-direction: column;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px 0;
+  }
+}

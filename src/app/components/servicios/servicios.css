@@ -1,0 +1,223 @@
+/* --- Contenedor Principal --- */
+.contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 5%;
+}
+
+/* --- Título de la sección con la línea gris divisoria --- */
+.titulo-seccion {
+  display: flex;
+  align-items: center;
+  font-size: 2.2rem;
+  color: var(--texto-titulos);
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.titulo-seccion::after {
+  content: "";
+  flex-grow: 1;
+  height: 1px;
+  background-color: #e6e6e6;
+  margin-left: 20px;
+}
+
+/* --- Cuadrícula de Tarjetas --- */
+.grid-servicios {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+/* --- CTA (Llamado a la Acción) --- */
+.cta-section {
+  background-color: var(--fondo-gris-claro);
+  border-top: 1px solid #e6e6e6;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.cta-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 5%;
+}
+
+.cta-text {
+  font-size: 1.1rem;
+  color: #888;
+  margin: 0;
+}
+
+.btn-primary {
+  background-color: var(--color-primario-azul);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-hover-azul);
+}
+
+/* --- Sección Bienvenidos (Fondo del Cristo) --- */
+.welcome-section {
+  background-image: url('https://www.pakex.com.bo/wp-content/uploads/2015/04/core_values_bg2.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.welcome-overlay {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 80px 0;
+}
+
+.welcome-content {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.welcome-content h2 {
+  font-size: 2.8rem;
+  margin: 0;
+  color: var(--texto-titulos);
+}
+
+.cyan-text {
+  color: var(--color-acento-cyan);
+  font-size: 1.2rem;
+  margin: 10px 0 20px 0;
+  font-weight: bold;
+}
+
+.short-divider {
+  width: 50px;
+  border: 1px solid #ccc;
+  margin: 0 auto 30px auto;
+}
+
+.quote-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.author {
+  color: #000;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* --- Sección Sobre Nosotros y Consulta --- */
+.about-contact-section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.ac-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+}
+
+.about-preview h2 {
+  font-size: 2rem;
+  color: var(--texto-titulos);
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.about-preview p {
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.read-more {
+  color: var(--color-secundario-verde);
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* --- Tarjeta de Formulario Rápido --- */
+.quick-contact-card {
+  background: white;
+  border: 1px solid #eee;
+  padding: 35px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+}
+
+.quick-contact-card h3 {
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: var(--texto-titulos);
+}
+
+.quick-contact-card p {
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.quick-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.quick-form input, .quick-form select, .quick-form textarea {
+  background-color: #f7f7f7;
+  border: 1px solid #eee;
+  padding: 15px;
+  font-family: var(--fuente-textos);
+  color: #555;
+  outline: none;
+}
+
+.input-nombre { grid-column: 1; grid-row: 1; }
+.input-sujeto { grid-column: 2; grid-row: 1; }
+.input-email { grid-column: 1; grid-row: 2; }
+.input-select { grid-column: 1; grid-row: 3; }
+
+.input-mensaje {
+  grid-column: 2;
+  grid-row: 2 / span 2;
+  resize: none;
+  height: 100%;
+}
+
+.btn-enviar {
+  grid-column: 2;
+  justify-self: end;
+  margin-top: 10px;
+}
+
+/* --- Responsivo para Móviles --- */
+@media (max-width: 900px) {
+  .grid-servicios, .ac-grid, .quick-form {
+    grid-template-columns: 1fr;
+  }
+  .cta-flex {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .input-nombre, .input-sujeto, .input-email, .input-select, .input-mensaje, .btn-enviar {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}

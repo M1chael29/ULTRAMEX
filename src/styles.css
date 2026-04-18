@@ -1,1 +1,30 @@
-/* You can add global styles to this file, and also import other style files */
+/* src/styles.css */
+
+:root {
+  /* Paleta de colores PAKEx */
+  --color-primario-azul: #4853a5;
+  --color-hover-azul: #3b4698;
+  --color-secundario-verde: #528f5c;
+  --color-acento-cyan: #4ab9cf;
+  --fondo-gris-claro: #f5f5f5;
+  --texto-titulos: #444444;
+  --texto-parrafos: #aaaaaa;
+
+  /* Tipografías */
+  --fuente-titulos: 'Source Sans Pro', sans-serif;
+  --fuente-textos: 'Roboto', sans-serif;
+}
+
+body {
+  font-family: var(--fuente-textos);
+  color: var(--texto-parrafos);
+  margin: 0;
+  padding: 0;
+  background-color: var(--fondo-gris-claro); /* Añadí un fondo gris sutil para que las tarjetas blancas resalten */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--fuente-titulos);
+  color: var(--texto-titulos);
+  margin-top: 0;
+}

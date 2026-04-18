@@ -1,0 +1,92 @@
+.footer-container {
+  font-family: var(--fuente-textos), sans-serif;
+  color: #0c0909;
+}
+
+/* --- Franja Gris Clara --- */
+.footer-top {
+  background-color: #dbdbdb;
+  padding: 50px 5%;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-widget i {
+  font-size: 2.5rem;
+  color: white; /* En el original el ícono es sutil */
+  margin-bottom: 15px;
+}
+
+.footer-widget h4 {
+  font-family: var(--fuente-titulos), sans-serif;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.footer-widget p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.social-circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  background-color: var(--color-primario-azul);
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.social-circle:hover {
+  background-color: var(--color-hover-azul);
+}
+
+.social-circle i {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+/* --- Franja Azul Oscuro --- */
+.footer-bottom {
+  background-color: #07177c;
+  color: #d6d6d6;
+  padding: 20px 5%;
+  font-size: 0.9rem;
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Responsivo --- */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

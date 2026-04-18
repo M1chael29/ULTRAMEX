@@ -1,0 +1,40 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+.card-caja {
+  border: 1px solid #e6e6e6;
+  background-color: white;
+  padding: 35px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.textos {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.textos h3 {
+  font-size: 1.1rem;
+  color: var(--texto-titulos);
+  margin-top: 0;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.textos p {
+  color: #999;
+  font-size: 0.95rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.icono-fondo i {
+  font-size: 3.5rem; /* Ícono muy grande */
+  color: #e0e0e0; /* Gris muy clarito para efecto marca de agua */
+}

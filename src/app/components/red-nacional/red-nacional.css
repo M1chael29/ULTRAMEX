@@ -1,0 +1,116 @@
+/* --- Cabecera y Título --- */
+.page-header {
+  background-color: var(--fondo-gris-claro);
+  padding: 40px 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.page-header h1 {
+  font-size: 2.2rem;
+  margin: 0;
+  color: var(--texto-titulos);
+  text-transform: uppercase;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+/* --- Migas de Pan --- */
+.breadcrumbs {
+  border-bottom: 1px solid #e6e6e6;
+  padding: 15px 0;
+  font-size: 0.9rem;
+  background-color: white;
+}
+
+.breadcrumbs .brand {
+  font-weight: bold;
+  color: var(--texto-titulos);
+}
+
+.breadcrumbs .separator {
+  margin: 0 15px;
+  color: #ccc;
+}
+
+.breadcrumbs .current {
+  color: #999;
+}
+
+/* --- Contenido de Sucursales --- */
+.main-content {
+  padding: 50px 5%;
+  background-color: white;
+}
+
+.sucursales-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  margin-bottom: 50px;
+}
+
+.sucursal-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  color: var(--texto-titulos);
+}
+
+.sucursal-card p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: #888; /* Gris claro para el texto descriptivo */
+}
+
+.sucursal-card strong {
+  color: var(--texto-titulos); /* Gris oscuro para las etiquetas */
+}
+
+.sucursal-card a {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.sucursal-card a:hover {
+  color: var(--color-secundario-verde);
+}
+
+/* --- Galería de Fotos (Temporal) --- */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.foto-placeholder {
+  background-color: #eee;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-weight: bold;
+  border: 1px solid #ddd;
+}
+
+/* --- Responsivo para Celulares --- */
+@media (max-width: 900px) {
+  .sucursales-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .galeria-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .galeria-grid {
+    grid-template-columns: 1fr;
+  }
+}
